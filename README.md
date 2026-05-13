@@ -20,8 +20,6 @@ O projeto utiliza o que há de mais moderno no desenvolvimento web front-end:
 
 ```text
 ├── index.html       # Estrutura principal da página
-├── app.ts           # Lógica de negócio em TypeScript
-├── dist/            # Arquivos compilados para produção
 └── README.md        # Documentação do projeto
 ```
 
