@@ -1,6 +1,6 @@
 # 📝 TaskMaster Pro - Gerenciador de Tarefas
 
-O **TaskMaster Pro** é um sistema minimalista de gestão de atividades diárias, focado em alta performance e simplicidade. Desenvolvido para demonstrar a integração entre lógica TypeScript e estruturas HTML semânticas.
+O **TaskMaster Pro** é um sistema minimalista de gestão de atividades diárias, focado em alta performance e simplicidade. Desenvolvido com estruturas HTML.
 
 ## 🚀 Funcionalidades
 
@@ -14,8 +14,7 @@ O **TaskMaster Pro** é um sistema minimalista de gestão de atividades diárias
 O projeto utiliza o que há de mais moderno no desenvolvimento web front-end:
 
 1.  **HTML5**: Estruturação semântica da aplicação.
-2.  **TypeScript**: Superset do JavaScript que adiciona tipagem forte (evitando erros em tempo de execução).
-3.  **Git**: Controle de versionamento.
+2.  **Git**: Controle de versionamento.
 
 ## 📂 Estrutura do Projeto
 
