@@ -31,11 +31,7 @@ O projeto utiliza o que há de mais moderno no desenvolvimento web front-end:
     ```bash
     git clone https://github.com
     ```
-2.  Instale as dependências (caso existam) e compile o TypeScript:
-    ```bash
-    tsc app.ts
-    ```
-3.  Abra o arquivo `index.html` no seu navegador.
+2.  Abra o arquivo `index.html` no seu navegador.
 
 ---
 
