@@ -27,9 +27,9 @@ O projeto utiliza o que há de mais moderno no desenvolvimento web front-end:
 
 1.  Clone este repositório:
     ```bash
-    git clone https://github.com
+    git clone https://github.com/NicolasB404/Luis
     ```
-2.  Abra o arquivo `index.html` no seu navegador.
+2.  Abra os arquivos `.html` no seu navegador.
 
 ---
 
